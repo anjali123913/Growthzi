@@ -1,0 +1,133 @@
+.growthzi-contact {
+    background-color: #0a0a0a;
+    padding: 80px 10%;
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+
+.contact-title {
+    font-size: 2.2rem;
+    color: #FFD050; /* Signature Yellow */
+    margin-bottom: 50px;
+    font-weight: 600;
+}
+
+.contact-title span { color: #fff; }
+
+.growthzi-contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 50px;
+    align-items: start;
+}
+
+/* Left Side: Map & Info Styling */
+.growthzi-contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.map-container {
+    filter: grayscale(1) invert(1) contrast(1.2); /* Dark Map Effect */
+    border: 1px solid #333;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.info-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #1a1a1a;
+    padding: 15px 20px;
+    border-radius: 12px;
+    border: 1px solid #2a2a2a;
+}
+
+.info-icon { color: #FFD050; }
+
+.info-item p {
+    margin: 0;
+    font-size: 0.8rem;
+    color: #888;
+    text-transform: uppercase;
+}
+
+.info-item span {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* Right Side: Form Styling */
+.growthzi-contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.growthzi-contact-form input, 
+.growthzi-contact-form textarea {
+    background: #111;
+    border: 1px solid #333;
+    padding: 15px 20px;
+    border-radius: 10px;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.growthzi-contact-form input:focus, 
+.growthzi-contact-form textarea:focus {
+    border-color: #FFD050;
+    box-shadow: 0 0 10px rgba(255, 208, 80, 0.1);
+}
+
+.send-btn {
+    background: #FFD050;
+    color: #000;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.send-btn:hover {
+    background: #e6bb45;
+    transform: translateY(-2px);
+}
+
+/* --- Responsive Layout --- */
+@media (max-width: 992px) {
+    .growthzi-contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+    
+    .input-group {
+        grid-template-columns: 1fr;
+    }
+    
+    .growthzi-contact {
+        padding: 50px 5%;
+    }
+}

@@ -1,0 +1,149 @@
+.growthzi-about-section {
+    background-color: #0a0a0a;
+    color: white;
+    padding: 60px 10%;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Hero Section Styles */
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 80px;
+}
+
+.sub-text { font-size: 1.2rem; color: #fff; margin-bottom: 10px; }
+
+.main-name {
+    font-size: 5rem;
+    color: #FFD050; /* Exact Yellow from Screenshot */
+    line-height: 1;
+    font-weight: 800;
+    margin: 0;
+}
+
+.main-role {
+    font-size: 2.2rem;
+    margin: 20px 0 40px;
+    font-weight: 600;
+}
+
+.stats-row { display: flex; gap: 40px; }
+
+.stat-num {
+    font-size: 4rem;
+    font-weight: 900;
+    color: #333; /* Dark Grey numbers */
+    margin-right: 15px;
+}
+
+.stat-box {
+    display: flex;
+    align-items: center;
+}
+
+.stat-box p {
+    font-size: 0.75rem;
+    color: #888;
+    line-height: 1.3;
+    letter-spacing: 1px;
+}
+
+/* Avatar & Floating Icons */
+.hero-image-content { position: relative; }
+
+.avatar-circle {
+    width: 380px;
+    height: 380px;
+    background: #1a1a1a;
+    border-radius: 5%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    overflow: visible;
+}
+
+.profile-img { width: 90%; height: auto; }
+
+/* In badges ko aap background-image se set kar sakte hain */
+.tech-badge {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background: #222;
+    border-radius: 50%;
+    border: 2px solid #333;
+}
+.react { bottom: 15%; left: -10px; border-color: #61dafb; }
+.node { top: 20%; right: -15px; border-color: #68a063; }
+.ts { bottom: 10%; right: 5px; border-color: #3178c6; }
+
+/* About Me & Cards Layout */
+.about-details-container {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.about-title {
+    font-size: 2rem;
+    color: #FFD050;
+    margin-bottom: 20px;
+}
+
+.about-title span { color: #fff; }
+
+.about-description {
+    color: #ccc;
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+
+/* Info Cards Styling */
+.about-cards-area {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-card {
+    background: #1e1e1e; /* Card dark grey */
+    padding: 25px 30px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+    border: 1px solid #2a2a2a;
+}
+
+.info-card:hover { transform: translateY(-5px); border-color: #FFD050; }
+
+.card-info h3 { font-size: 1.4rem; margin-bottom: 8px; font-weight: 500; }
+
+.card-info a {
+    color: #FFD050;
+    text-decoration: underline;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.card-icon { color: #FFD050; }
+
+/* --- Responsive (Mobile View) --- */
+@media (max-width: 1024px) {
+    .hero-container, .about-details-container {
+        flex-direction: column;
+        grid-template-columns: 1fr;
+        text-align: left;
+    }
+    
+    .hero-image-content { margin-top: 50px; order: -1; } /* Image mobile me pehle dikhegi */
+    
+    .main-name { font-size: 3.5rem; }
+    
+    .avatar-circle { width: 300px; height: 300px; }
+}

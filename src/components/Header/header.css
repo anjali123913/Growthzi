@@ -1,0 +1,180 @@
+/* Base Styles */
+:root {
+    --bg-black: #0a0a0a;
+    --text-grey: #888;
+    --text-white: #ffffff;
+    --accent-gold: #c4a47c; /* Screenshot ka golden border color */
+}
+
+.growthzi-header {
+    background-color: var(--bg-black);
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Navbar Styling */
+.growthzi-header-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    border-bottom: 1px solid #222;
+}
+
+.growthzi-header-logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.growthzi-header-logo .grey { color: var(--text-grey); }
+.growthzi-header-logo .white { color: var(--text-white); }
+
+.growthzi-header-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    align-items: center;
+}
+
+.growthzi-header-menu li a {
+    text-decoration: none;
+    color: var(--text-white);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.growthzi-header-menu li a:hover {
+    color: var(--accent-gold);
+}
+
+/* Social & Button Styling */
+.nav-right-desktop {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.social-links-desktop {
+    display: flex;
+    gap: 20px;
+    color: var(--text-white);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.social-link { display: none; } /* Mobile drawer ke liye */
+
+.contact-me-btn {
+    background: transparent;
+    color: white;
+    border: 2px solid var(--accent-gold);
+    padding: 8px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.contact-me-btn:hover {
+    background: var(--accent-gold);
+    color: black;
+}
+
+/* Hero Section Styling */
+.growthzi-header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+.highlight { color: var(--accent-gold); }
+
+.growthzi-header-role {
+    font-size: 1.5rem;
+    color: var(--text-grey);
+    margin-bottom: 30px;
+}
+
+.growthzi-header-stats {
+    display: flex;
+    gap: 20px;
+}
+
+.stat-box {
+    background: #1a1a1a;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.growthzi-header-avatar {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 30px;
+    background: #1a1a1a;
+}
+
+/* --- Responsive & Mobile Menu (Left Open) --- */
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+@media (max-width: 992px) {
+    .nav-right-desktop { display: none; }
+    .hamburger { display: block; }
+
+    .growthzi-header-menu {
+        position: fixed;
+        left: -100%; /* Shuru me bahar rahega */
+        top: 0;
+        flex-direction: column;
+        background: #111;
+        width: 280px;
+        height: 100vh;
+        padding: 50px 30px;
+        transition: 0.4s ease-in-out;
+        z-index: 1000;
+        align-items: flex-start;
+        box-shadow: 10px 0 20px rgba(0,0,0,0.5);
+    }
+
+    .growthzi-header-menu.open {
+        left: 0; /* Left se andar aayega */
+    }
+
+    .social-link {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .close-btn {
+        margin-bottom: 30px;
+        cursor: pointer;
+    }
+
+    .growthzi-header-content {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 5%;
+    }
+
+    .growthzi-header-stats {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-text h1 { font-size: 2.5rem; }
+}

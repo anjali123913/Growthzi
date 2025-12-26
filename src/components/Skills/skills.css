@@ -1,0 +1,92 @@
+.growthzi-skills {
+    background-color: #0a0a0a; /* Same as about section */
+    padding: 80px 10%;
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+
+.skills-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Heading style matching aboutMe() from image */
+.skills-title {
+    font-size: 2.2rem;
+    color: #FFD050; /* Exact Yellow */
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+.skills-title span {
+    color: #ffffff;
+}
+
+/* Grid Layout */
+.growthzi-skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Card Styling - Matching the cards in image_15d0ed.jpg */
+.growthzi-skills-card {
+    background: #1e1e1e; /* Card dark grey */
+    padding: 25px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #2a2a2a;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.growthzi-skills-card:hover {
+    transform: translateY(-5px);
+    border-color: #FFD050;
+    box-shadow: 0 10px 20px rgba(255, 208, 80, 0.1);
+}
+
+.skill-info h3 {
+    font-size: 1.4rem;
+    margin: 0 0 5px 0;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.skill-level {
+    font-size: 0.85rem;
+    color: #FFD050; /* Yellow text for level/link */
+    font-weight: 600;
+    text-transform: uppercase;
+    opacity: 0.8;
+}
+
+.skill-icon-box {
+    background: #252525;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFD050; /* Yellow icon */
+    border: 1px solid #333;
+}
+
+/* --- Responsive View --- */
+@media (max-width: 768px) {
+    .growthzi-skills {
+        padding: 50px 5%;
+    }
+    
+    .growthzi-skills-grid {
+        grid-template-columns: 1fr; /* Mobile me single column */
+    }
+
+    .skills-title {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+}

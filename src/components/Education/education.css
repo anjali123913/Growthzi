@@ -1,0 +1,96 @@
+.growthzi-education {
+    background-color: #0a0a0a;
+    color: white;
+    padding: 80px 10%;
+    font-family: 'Inter', sans-serif;
+}
+
+.edu-title {
+    font-size: 2.2rem;
+    color: #FFD050; /* Signature Yellow */
+    margin-bottom: 50px;
+    font-weight: 600;
+}
+
+.edu-title span { color: #fff; }
+
+.growthzi-education-list {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.edu-main-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.edu-text-group {
+    max-width: 70%;
+}
+
+.edu-degree {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #efefef;
+}
+
+.edu-university {
+    font-size: 1.1rem;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.edu-bullets {
+    list-style: none;
+    padding-left: 20px;
+}
+
+.edu-bullets li {
+    position: relative;
+    color: #999;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+/* Custom Bullet Point Style */
+.edu-bullets li::before {
+    content: "•";
+    color: #FFD050;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+.edu-year {
+    font-size: 1.1rem;
+    color: #888;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* --- Responsive View --- */
+@media (max-width: 768px) {
+    .edu-main-info {
+        flex-direction: column-reverse; /* Mobile par year pehle ya baad me stack hoga */
+        gap: 15px;
+    }
+
+    .edu-text-group {
+        max-width: 100%;
+    }
+
+    .edu-year {
+        align-self: flex-start;
+        font-size: 1rem;
+        color: #FFD050; /* Mobile par visibility ke liye yellow highlight */
+    }
+
+    .edu-degree {
+        font-size: 1.1rem;
+    }
+}

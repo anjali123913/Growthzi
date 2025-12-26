@@ -1,0 +1,31 @@
+/* Footer main container */
+.growthzi-footer {
+    background-color: #1a1a1a; /* Screenshot se match karta dark grey background */
+    padding: 30px 10%; /* Sahi spacing ke liye */
+    width: 100%;
+    display: flex;
+    justify-content: flex-end; /* Text ko right side lane ke liye */
+    align-items: center;
+    border-top: 1px solid #2a2a2a; /* Subtle line for separation */
+}
+
+/* Footer text styling */
+.growthzi-footer-content p {
+    color: #999999; /* Light grey text color as per screenshot */
+    font-size: 0.95rem;
+    font-family: 'Inter', sans-serif; /* Modern clean font */
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+/* --- Responsive View --- */
+@media (max-width: 768px) {
+    .growthzi-footer {
+        justify-content: center; /* Mobile pe text center ho jayega */
+        padding: 20px 5%;
+    }
+    
+    .growthzi-footer-content p {
+        font-size: 0.85rem;
+    }
+}
